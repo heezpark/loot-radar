@@ -1,0 +1,48 @@
+name: Daily LootRadar PC Game Deals
+
+on:
+  schedule:
+    # 매일 UTC 13:13 (한국 오후 22:13 / 미국 동부 오전 08:13 / 유럽 오후 14:13 골든타임)
+    - cron: "13 13 * * *"
+    # 안전망 백업 UTC 14:07
+    - cron: "7 14 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: daily-lootradar-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-game-deals:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch PC Game Deals & Build Site
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GAME_TELEGRAM_CHANNEL: ${{ secrets.GAME_TELEGRAM_CHANNEL }}
+          FANATICAL_AFFILIATE_PREFIX: ${{ secrets.FANATICAL_AFFILIATE_PREFIX }}
+          HUMBLE_PARTNER_ID: ${{ secrets.HUMBLE_PARTNER_ID }}
+          GMG_AFFILIATE_PREFIX: ${{ secrets.GMG_AFFILIATE_PREFIX }}
+        run: python update_game_deals.py --ci
+
+      - name: Commit and Push updated site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html sitemap.xml robots.txt data/
+          git diff --staged --quiet || (git commit -m "chore: daily LootRadar game deals update" && git push)
