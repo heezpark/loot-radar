@@ -1,6 +1,6 @@
 window.GAME_DEALS_DATA = {
   "updated_at": "2026-12-15",
-  "updated_at_display": "Dec 15, 13:00 UTC",
+  "updated_at_display": "Dec 15, 14:55 UTC",
   "date_label": "Dec 15, 2026",
   "items": [
     {
@@ -17,7 +17,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Free PC Games",
@@ -29,11 +29,11 @@ window.GAME_DEALS_DATA = {
       "steam_rating": 0,
       "metacritic": 0,
       "image_url": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
-      "deal_url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+      "deal_url": "https://store.epicgames.com/p/pinlody-midnight-gold-0befd9",
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Free PC Games",
@@ -45,11 +45,11 @@ window.GAME_DEALS_DATA = {
       "steam_rating": 0,
       "metacritic": 0,
       "image_url": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
-      "deal_url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
+      "deal_url": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
       "end_date": "2026-12-17 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Free PC Games",
@@ -61,49 +61,11 @@ window.GAME_DEALS_DATA = {
       "steam_rating": 0,
       "metacritic": 0,
       "image_url": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-      "deal_url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+      "deal_url": "https://store.epicgames.com/p/bunnyhop-a179fb",
       "end_date": "2026-12-31 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-15T13:00:29+00:00"
-    },
-    {
-      "category": "Top Steam Deals",
-      "title": "LEGO Star Wars: The Skywalker Saga Galactic Edition",
-      "store": "GreenManGaming",
-      "normal_price": 69.99,
-      "sale_price": 5.81,
-      "savings_pct": 92,
-      "steam_rating": 90,
-      "steam_rating_count": 38741,
-      "metacritic": 0,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/785847/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/785847/capsule_231x87.jpg?t=1698432746",
-      "deal_url": "https://www.cheapshark.com/redirect?dealID=EwCkD13oSTlPTicxREj1s1xj9pDUnrwE%2FBQqB03M4pw%3D",
-      "end_date": "",
-      "is_free": false,
-      "deal_score": 17.3,
-      "id": "game-005",
-      "collected_at": "2026-12-15T13:00:29+00:00"
-    },
-    {
-      "category": "Top Steam Deals",
-      "title": "Dying Light 2: Stay Human Digital Extras Edition",
-      "store": "GreenManGaming",
-      "normal_price": 69.99,
-      "sale_price": 6.09,
-      "savings_pct": 91,
-      "steam_rating": 79,
-      "steam_rating_count": 168368,
-      "metacritic": 0,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1150220/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1150220/a0ced8851916c07adebcaff392330545e078fe1d/capsule_231x87.jpg?t=1738590604",
-      "deal_url": "https://www.cheapshark.com/redirect?dealID=GTxCIBxhhrzVP3XnDK6lDeNDH%2B%2Bb7P%2B6euF8F1JiF9Q%3D",
-      "end_date": "",
-      "is_free": false,
-      "deal_score": 16.92,
-      "id": "game-006",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -113,16 +75,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.99,
       "savings_pct": 90,
       "steam_rating": 88,
-      "steam_rating_count": 30156,
+      "steam_rating_count": 30158,
       "metacritic": 90,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
-      "deal_url": "https://www.cheapshark.com/redirect?dealID=7xy5A9tNsHVw8JjckcBDRr7PL6MXHN4jBwRXQ9GX6Ps%3D",
+      "deal_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "end_date": "",
       "is_free": false,
       "deal_score": 16.54,
-      "id": "game-007",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
+      "id": "game-005",
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -136,12 +99,13 @@ window.GAME_DEALS_DATA = {
       "metacritic": 91,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099",
-      "deal_url": "https://www.cheapshark.com/redirect?dealID=BwBySgiQDWSUWaevxrBX4Ptg5RlGSMGJHSrLWgJlmrA%3D",
+      "deal_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "end_date": "",
       "is_free": false,
       "deal_score": 16.23,
-      "id": "game-008",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
+      "id": "game-006",
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -155,12 +119,13 @@ window.GAME_DEALS_DATA = {
       "metacritic": 85,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696",
-      "deal_url": "https://www.cheapshark.com/redirect?dealID=sydEo6waoMDxxNgrUl04MnEntodqKGH6NCgUkBCtObU%3D",
+      "deal_url": "https://www.fanatical.com/en/game/shadow-tactics-blades-of-the-shogun",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.720000000000002,
-      "id": "game-009",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "direct_url": "https://www.fanatical.com/en/game/shadow-tactics-blades-of-the-shogun",
+      "id": "game-007",
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -170,16 +135,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.59,
       "savings_pct": 92,
       "steam_rating": 88,
-      "steam_rating_count": 635,
+      "steam_rating_count": 636,
       "metacritic": 84,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791",
-      "deal_url": "https://www.cheapshark.com/redirect?dealID=7xh47COvylsUNj6UlLQoTr8qesilsGngT7wbTE%2B0d7k%3D",
+      "deal_url": "https://www.fanatical.com/en/game/aces-and-adventures",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.540000000000003,
-      "id": "game-010",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "direct_url": "https://www.fanatical.com/en/game/aces-and-adventures",
+      "id": "game-008",
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -189,16 +155,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.99,
       "savings_pct": 90,
       "steam_rating": 88,
-      "steam_rating_count": 21777,
+      "steam_rating_count": 21778,
       "metacritic": 76,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287390/capsule_231x87.jpg?t=1792681177",
-      "deal_url": "https://www.cheapshark.com/redirect?dealID=iykbQA9QILR7pRES2j0%2BNkATsLlHtqRugk7i1TA7Oq0%3D",
+      "deal_url": "https://www.fanatical.com/en/game/metro-last-light-redux",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.440000000000001,
-      "id": "game-011",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "direct_url": "https://www.fanatical.com/en/game/metro-last-light-redux",
+      "id": "game-009",
+      "collected_at": "2026-12-15T14:55:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -212,12 +179,53 @@ window.GAME_DEALS_DATA = {
       "metacritic": 87,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517180/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517180/capsule_231x87.jpg?t=1744981735",
-      "deal_url": "https://www.cheapshark.com/redirect?dealID=uX7L3oCUPD4YxhpVkysj3v7vk0kWcmypeRoNxn7EWIw%3D",
+      "deal_url": "https://www.fanatical.com/en/game/mindcop",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.27,
+      "direct_url": "https://www.fanatical.com/en/game/mindcop",
+      "id": "game-010",
+      "collected_at": "2026-12-15T14:55:32+00:00"
+    },
+    {
+      "category": "Top Steam Deals",
+      "title": "Fell Seal: Arbiter's Mark",
+      "store": "Fanatical",
+      "normal_price": 29.99,
+      "sale_price": 2.54,
+      "savings_pct": 92,
+      "steam_rating": 88,
+      "steam_rating_count": 3454,
+      "metacritic": 82,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/capsule_231x87.jpg?t=1789474578",
+      "deal_url": "https://www.fanatical.com/en/game/fell-seal-arbiters-mark",
+      "end_date": "",
+      "is_free": false,
+      "deal_score": 15.240000000000002,
+      "direct_url": "https://www.fanatical.com/en/game/fell-seal-arbiters-mark",
+      "id": "game-011",
+      "collected_at": "2026-12-15T14:55:32+00:00"
+    },
+    {
+      "category": "Top Steam Deals",
+      "title": "When Ski Lifts Go Wrong",
+      "store": "Fanatical",
+      "normal_price": 14.99,
+      "sale_price": 1.19,
+      "savings_pct": 92,
+      "steam_rating": 87,
+      "steam_rating_count": 524,
+      "metacritic": 80,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638000/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638000/capsule_231x87.jpg?t=1743421609",
+      "deal_url": "https://www.fanatical.com/en/game/when-ski-lifts-go-wrong",
+      "end_date": "",
+      "is_free": false,
+      "deal_score": 15.21,
+      "direct_url": "https://www.fanatical.com/en/game/when-ski-lifts-go-wrong",
       "id": "game-012",
-      "collected_at": "2026-12-15T13:00:29+00:00"
+      "collected_at": "2026-12-15T14:55:32+00:00"
     }
   ]
 };
