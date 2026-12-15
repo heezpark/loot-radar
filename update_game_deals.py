@@ -34,38 +34,58 @@ LAST_SEND_PATH = SITE_DIR / "data" / "last_send.json"
 USER_AGENT = "LootRadarBot/1.0 (+https://heezpark.github.io/loot-radar/)"
 HEADERS = {"User-Agent": USER_AGENT, "Accept": "application/json"}
 
-# CheapShark 스토어 ID 매핑 (공식 정품 스팀키 제휴 가능 스토어)
+# CheapShark 스토어 ID 매핑 (Awin 수익 집중을 위해 Fanatical 단독 우선)
 STORE_META = {
     "15": {"name": "Fanatical", "badge": "Fanatical"},
-    "11": {"name": "Humble Store", "badge": "Humble"},
-    "3": {"name": "GreenManGaming", "badge": "GMG"},
 }
+FANATICAL_AWIN_MID = "118821"
 
 
-def build_affiliate_url(raw_url: str, store_name: str) -> str:
+def resolve_gamerpower_direct_url(gp_url: str) -> str:
+    """GamerPower 301 리다이렉트를 풀어 Epic Games / Steam 공식 스토어 직링크를 반환합니다."""
+    if not gp_url or "gamerpower.com/open/" not in gp_url:
+        return gp_url
+    try:
+        res = requests.get(gp_url, headers=HEADERS, allow_redirects=False, timeout=8)
+        loc = (res.headers.get("Location") or "").strip()
+        if loc and loc.startswith("http"):
+            return loc
+    except Exception:
+        pass
+    return gp_url
+
+
+def resolve_fanatical_direct_url(title: str) -> str:
+    """CheapShark 403 리다이렉트를 우회해 Fanatical 공식 상품 직링크(HEAD 200 검증)를 생성합니다."""
+    slug = re.sub(r"[^a-z0-9]+", "-", title.lower().replace("'", "")).strip("-")
+    direct_url = f"https://www.fanatical.com/en/game/{slug}"
+    try:
+        res = requests.head(direct_url, headers=HEADERS, allow_redirects=True, timeout=6)
+        if res.status_code == 200 and "fanatical.com" in res.url:
+            return res.url
+    except Exception:
+        pass
+    return f"https://www.fanatical.com/en/search?search={quote(title)}"
+
+
+def build_affiliate_url(direct_url: str, store_name: str, clickref: str = "") -> str:
     """
-    해외 제휴사 승인 후 환경변수(Secrets)만 넣으면 모든 링크가 자동으로 수익 링크로 전환됩니다.
-    - FANATICAL_AFFILIATE_PREFIX: Impact.com 딥링크 프리픽스 (예: https://fanatical.sjv.io/c/12345/67890/1234?u=)
-    - HUMBLE_PARTNER_ID: Humble Bundle 파트너 ID (예: lootradar)
+    Awin 승인 완료 후 AWIN_PUBLISHER_ID 시크릿(예: 3189071)이 설정되면
+    Fanatical 직링크를 Awin 공식 딥링크(clickref 추적 포함)로 자동 변환합니다.
     """
-    if not raw_url:
+    if not direct_url:
         return "https://heezpark.github.io/loot-radar/"
 
     if store_name == "Fanatical":
-        prefix = os.getenv("FANATICAL_AFFILIATE_PREFIX", "").strip()
-        if prefix:
-            return f"{prefix}{quote(raw_url, safe='')}"
-    elif store_name == "Humble Store":
-        partner_id = os.getenv("HUMBLE_PARTNER_ID", "").strip()
-        if partner_id:
-            sep = "&" if "?" in raw_url else "?"
-            return f"{raw_url}{sep}partner={partner_id}"
-    elif store_name == "GreenManGaming":
-        prefix = os.getenv("GMG_AFFILIATE_PREFIX", "").strip()
-        if prefix:
-            return f"{prefix}{quote(raw_url, safe='')}"
+        awin_aff_id = os.getenv("AWIN_PUBLISHER_ID", "").strip()
+        if awin_aff_id:
+            ref_param = f"&clickref={quote(clickref, safe='')}" if clickref else ""
+            return (
+                f"https://www.awin1.com/cread.php?awinmid={FANATICAL_AWIN_MID}"
+                f"&awinaffid={awin_aff_id}{ref_param}&ued={quote(direct_url, safe='')}"
+            )
 
-    return raw_url
+    return direct_url
 
 
 def fetch_free_pc_games(limit: int = 4) -> list[dict]:
@@ -107,6 +127,9 @@ def fetch_free_pc_games(limit: int = 4) -> list[dict]:
         platforms = (g.get("platforms") or "PC").replace("PC, ", "").strip()
         store_label = platforms.split(",")[0].strip() if platforms else "PC"
 
+        raw_gp_url = g.get("open_giveaway_url") or g.get("gamerpower_url") or ""
+        direct_store_url = resolve_gamerpower_direct_url(raw_gp_url)
+
         results.append({
             "category": "Free PC Games",
             "title": clean_title,
@@ -117,7 +140,7 @@ def fetch_free_pc_games(limit: int = 4) -> list[dict]:
             "steam_rating": 0,
             "metacritic": 0,
             "image_url": g.get("image") or g.get("thumbnail") or "",
-            "deal_url": g.get("open_giveaway_url") or g.get("gamerpower_url") or "",
+            "deal_url": direct_store_url,
             "end_date": (g.get("end_date") or "").replace("N/A", "").strip(),
             "is_free": True,
         })
@@ -161,8 +184,6 @@ def fetch_steam_key_deals(limit: int = 8) -> list[dict]:
                 if steam_rating > 0 and rating_count < 200 and metacritic < 75:
                     continue
 
-                deal_id = d.get("dealID", "")
-                raw_redirect = f"https://www.cheapshark.com/redirect?dealID={deal_id}" if deal_id else ""
                 # 가능하면 스팀 앱 고화질 헤더 이미지 사용 (깨짐 방지)
                 steam_app_id = d.get("steamAppID")
                 img_url = (
@@ -183,7 +204,7 @@ def fetch_steam_key_deals(limit: int = 8) -> list[dict]:
                     "metacritic": metacritic,
                     "image_url": img_url,
                     "fallback_thumb": d.get("thumb") or "",
-                    "deal_url": build_affiliate_url(raw_redirect, meta["name"]),
+                    "deal_url": "",
                     "end_date": "",
                     "is_free": False,
                     "deal_score": float(d.get("dealRating") or 0) + (savings * 0.05) + (steam_rating * 0.03),
@@ -200,9 +221,14 @@ def fetch_steam_key_deals(limit: int = 8) -> list[dict]:
         if key not in by_title or item["sale_price"] < by_title[key]["sale_price"]:
             by_title[key] = item
 
-    # 딜 점수 + 할인율 기준 정렬 후 상위 limit개 엄선
-    ranked = sorted(by_title.values(), key=lambda x: (x["deal_score"], x["savings_pct"]), reverse=True)
-    return ranked[:limit]
+    # 딜 점수 + 할인율 기준 정렬 후 상위 limit개 엄선 뒤 공식 스토어 직링크 확정
+    ranked = sorted(by_title.values(), key=lambda x: (x["deal_score"], x["savings_pct"]), reverse=True)[:limit]
+    for idx, item in enumerate(ranked, 1):
+        direct_url = resolve_fanatical_direct_url(item["title"]) if item["store"] == "Fanatical" else ""
+        clickref = f"lr-{re.sub(r'[^a-z0-9]+', '-', item['title'].lower()).strip('-')[:24]}"
+        item["direct_url"] = direct_url
+        item["deal_url"] = build_affiliate_url(direct_url, item["store"], clickref=clickref)
+    return ranked
 
 
 def read_last_send_date() -> str:
