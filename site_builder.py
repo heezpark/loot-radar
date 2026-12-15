@@ -171,6 +171,9 @@ def build_all_site_files() -> list[str]:
                     <span class="hero-tag">🎮 Daily Verified PC Game Deals</span>
                     <h1>Free PC Games &amp;<br><span class="accent">Up to {max_off}% OFF</span> Steam Keys</h1>
                     <p class="hero-desc">Real historical prices, verified Steam ratings, and 100% official stores only (Epic, Steam, Fanatical, Humble, GMG). Zero gray-market keys.</p>
+                    <div class="hero-actions">
+                        <a href="https://t.me/lootradar_pc_deals" target="_blank" rel="noopener" class="tg-btn">✈️ Join Daily Free Game Alerts on Telegram</a>
+                    </div>
                 </div>
                 <div class="hero-stats">
                     <div class="stat">
