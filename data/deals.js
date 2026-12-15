@@ -1,6 +1,6 @@
 window.GAME_DEALS_DATA = {
   "updated_at": "2026-12-15",
-  "updated_at_display": "Dec 15, 12:54 UTC",
+  "updated_at_display": "Dec 15, 13:00 UTC",
   "date_label": "Dec 15, 2026",
   "items": [
     {
@@ -17,7 +17,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Free PC Games",
@@ -33,7 +33,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-17 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-31 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -84,7 +84,7 @@ window.GAME_DEALS_DATA = {
       "is_free": false,
       "deal_score": 17.3,
       "id": "game-005",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -103,7 +103,7 @@ window.GAME_DEALS_DATA = {
       "is_free": false,
       "deal_score": 16.92,
       "id": "game-006",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -122,7 +122,7 @@ window.GAME_DEALS_DATA = {
       "is_free": false,
       "deal_score": 16.54,
       "id": "game-007",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -141,7 +141,7 @@ window.GAME_DEALS_DATA = {
       "is_free": false,
       "deal_score": 16.23,
       "id": "game-008",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -160,7 +160,7 @@ window.GAME_DEALS_DATA = {
       "is_free": false,
       "deal_score": 15.720000000000002,
       "id": "game-009",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -179,7 +179,7 @@ window.GAME_DEALS_DATA = {
       "is_free": false,
       "deal_score": 15.540000000000003,
       "id": "game-010",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -198,7 +198,7 @@ window.GAME_DEALS_DATA = {
       "is_free": false,
       "deal_score": 15.440000000000001,
       "id": "game-011",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -217,7 +217,7 @@ window.GAME_DEALS_DATA = {
       "is_free": false,
       "deal_score": 15.27,
       "id": "game-012",
-      "collected_at": "2026-12-15T12:54:02+00:00"
+      "collected_at": "2026-12-15T13:00:29+00:00"
     }
   ]
 };
