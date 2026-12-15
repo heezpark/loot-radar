@@ -222,9 +222,9 @@ def write_last_send_record(today_utc: str) -> None:
 
 
 def publish_to_telegram_channel(items: list[dict], live_url: str, display_date: str) -> bool:
-    """영어권 글로벌 텔레그램 공개 채널(GAME_TELEGRAM_CHANNEL)로 일간 다이제스트 1건을 발행합니다."""
+    """영어권 글로벌 텔레그램 공개 채널(@lootradar_pc_deals)로 일간 다이제스트 1건을 발행합니다."""
     bot_token = (os.getenv("GAME_TELEGRAM_BOT_TOKEN") or os.getenv("TELEGRAM_BOT_TOKEN") or "").strip()
-    channel_id = os.getenv("GAME_TELEGRAM_CHANNEL", "").strip()
+    channel_id = (os.getenv("GAME_TELEGRAM_CHANNEL") or "@lootradar_pc_deals").strip()
     if not bot_token or not channel_id or not items:
         return False
 
@@ -339,7 +339,8 @@ def update_game_deals(ci_mode: bool = False, force_publish: bool = False) -> boo
         except Exception as e:
             print(f"  ⚠️ Deploy error: {e}")
 
-    if os.getenv("GAME_TELEGRAM_CHANNEL", "").strip():
+    channel_id = (os.getenv("GAME_TELEGRAM_CHANNEL") or "@lootradar_pc_deals").strip()
+    if channel_id:
         if not force_publish and read_last_send_date() == today_utc:
             print(f"⏭️ Already published today ({today_utc}). Skipping duplicate broadcast.")
         else:
