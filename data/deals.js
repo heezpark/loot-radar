@@ -1,7 +1,7 @@
 window.GAME_DEALS_DATA = {
-  "updated_at": "2026-12-15",
-  "updated_at_display": "Dec 15, 14:55 UTC",
-  "date_label": "Dec 15, 2026",
+  "updated_at": "2026-12-16",
+  "updated_at_display": "Dec 16, 06:35 UTC",
+  "date_label": "Dec 16, 2026",
   "items": [
     {
       "category": "Free PC Games",
@@ -13,11 +13,11 @@ window.GAME_DEALS_DATA = {
       "steam_rating": 0,
       "metacritic": 0,
       "image_url": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
-      "deal_url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+      "deal_url": "https://store.epicgames.com/p/wondering-heart-411758",
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Free PC Games",
@@ -33,7 +33,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-17 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-31 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -75,17 +75,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.99,
       "savings_pct": 90,
       "steam_rating": 88,
-      "steam_rating_count": 30158,
+      "steam_rating_count": 30163,
       "metacritic": 90,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
       "deal_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "end_date": "",
       "is_free": false,
-      "deal_score": 16.54,
+      "deal_score": 16.34,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-005",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -102,10 +102,10 @@ window.GAME_DEALS_DATA = {
       "deal_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "end_date": "",
       "is_free": false,
-      "deal_score": 16.23,
+      "deal_score": 16.03,
       "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "id": "game-006",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -122,10 +122,10 @@ window.GAME_DEALS_DATA = {
       "deal_url": "https://www.fanatical.com/en/game/shadow-tactics-blades-of-the-shogun",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.720000000000002,
+      "deal_score": 15.52,
       "direct_url": "https://www.fanatical.com/en/game/shadow-tactics-blades-of-the-shogun",
       "id": "game-007",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -142,10 +142,10 @@ window.GAME_DEALS_DATA = {
       "deal_url": "https://www.fanatical.com/en/game/aces-and-adventures",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.540000000000003,
+      "deal_score": 15.34,
       "direct_url": "https://www.fanatical.com/en/game/aces-and-adventures",
       "id": "game-008",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -155,17 +155,37 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.99,
       "savings_pct": 90,
       "steam_rating": 88,
-      "steam_rating_count": 21778,
+      "steam_rating_count": 21786,
       "metacritic": 76,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287390/capsule_231x87.jpg?t=1792681177",
       "deal_url": "https://www.fanatical.com/en/game/metro-last-light-redux",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.440000000000001,
+      "deal_score": 15.34,
       "direct_url": "https://www.fanatical.com/en/game/metro-last-light-redux",
       "id": "game-009",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
+    },
+    {
+      "category": "Top Steam Deals",
+      "title": "Zombie Army 4: Dead War",
+      "store": "Fanatical",
+      "normal_price": 49.99,
+      "sale_price": 1.99,
+      "savings_pct": 96,
+      "steam_rating": 86,
+      "steam_rating_count": 3259,
+      "metacritic": 74,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/694280/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/694280/capsule_231x87.jpg?t=1786965015",
+      "deal_url": "https://www.fanatical.com/en/game/zombie-army-4-dead-war",
+      "end_date": "",
+      "is_free": false,
+      "deal_score": 15.180000000000001,
+      "direct_url": "https://www.fanatical.com/en/game/zombie-army-4-dead-war",
+      "id": "game-010",
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -182,10 +202,10 @@ window.GAME_DEALS_DATA = {
       "deal_url": "https://www.fanatical.com/en/game/mindcop",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.27,
+      "deal_score": 15.170000000000002,
       "direct_url": "https://www.fanatical.com/en/game/mindcop",
-      "id": "game-010",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "id": "game-011",
+      "collected_at": "2026-12-16T06:35:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -195,37 +215,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 2.54,
       "savings_pct": 92,
       "steam_rating": 88,
-      "steam_rating_count": 3454,
+      "steam_rating_count": 3455,
       "metacritic": 82,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/capsule_231x87.jpg?t=1789474578",
       "deal_url": "https://www.fanatical.com/en/game/fell-seal-arbiters-mark",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.240000000000002,
+      "deal_score": 15.14,
       "direct_url": "https://www.fanatical.com/en/game/fell-seal-arbiters-mark",
-      "id": "game-011",
-      "collected_at": "2026-12-15T14:55:32+00:00"
-    },
-    {
-      "category": "Top Steam Deals",
-      "title": "When Ski Lifts Go Wrong",
-      "store": "Fanatical",
-      "normal_price": 14.99,
-      "sale_price": 1.19,
-      "savings_pct": 92,
-      "steam_rating": 87,
-      "steam_rating_count": 524,
-      "metacritic": 80,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638000/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/638000/capsule_231x87.jpg?t=1743421609",
-      "deal_url": "https://www.fanatical.com/en/game/when-ski-lifts-go-wrong",
-      "end_date": "",
-      "is_free": false,
-      "deal_score": 15.21,
-      "direct_url": "https://www.fanatical.com/en/game/when-ski-lifts-go-wrong",
       "id": "game-012",
-      "collected_at": "2026-12-15T14:55:32+00:00"
+      "collected_at": "2026-12-16T06:35:26+00:00"
     }
   ]
 };
