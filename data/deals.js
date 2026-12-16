@@ -1,6 +1,6 @@
 window.GAME_DEALS_DATA = {
   "updated_at": "2026-12-16",
-  "updated_at_display": "Dec 16, 21:45 UTC",
+  "updated_at_display": "Dec 16, 22:09 UTC",
   "date_label": "Dec 16, 2026",
   "items": [
     {
@@ -13,11 +13,11 @@ window.GAME_DEALS_DATA = {
       "steam_rating": 0,
       "metacritic": 0,
       "image_url": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
-      "deal_url": "https://store.epicgames.com/p/wondering-heart-411758",
+      "deal_url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Free PC Games",
@@ -33,7 +33,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-17 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-31 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -85,7 +85,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 16.34,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-005",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -105,7 +105,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 16.03,
       "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "id": "game-006",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -125,7 +125,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.77,
       "direct_url": "https://www.fanatical.com/en/game/zombie-army-trilogy",
       "id": "game-007",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -145,7 +145,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.52,
       "direct_url": "https://www.fanatical.com/en/game/shadow-tactics-blades-of-the-shogun",
       "id": "game-008",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -165,7 +165,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.34,
       "direct_url": "https://www.fanatical.com/en/game/aces-and-adventures",
       "id": "game-009",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -185,7 +185,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.34,
       "direct_url": "https://www.fanatical.com/en/game/metro-last-light-redux",
       "id": "game-010",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -205,7 +205,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.170000000000002,
       "direct_url": "https://www.fanatical.com/en/game/mindcop",
       "id": "game-011",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -225,7 +225,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.14,
       "direct_url": "https://www.fanatical.com/en/game/fell-seal-arbiters-mark",
       "id": "game-012",
-      "collected_at": "2026-12-16T21:45:10+00:00"
+      "collected_at": "2026-12-16T22:09:43+00:00"
     }
   ]
 };
