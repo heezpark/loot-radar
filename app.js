@@ -1,4 +1,57 @@
 (function () {
+    const TRACK_URL = "https://affiliate-dashboard.heezpark.workers.dev/api/track";
+    const NOTRACK_KEY = "lr_notrack";
+
+    (function syncNoTrackFlag() {
+        try {
+            const url = new URL(window.location.href);
+            const flag = url.searchParams.get("notrack");
+            if (flag === "1") {
+                localStorage.setItem(NOTRACK_KEY, "1");
+            } else if (flag === "0") {
+                localStorage.removeItem(NOTRACK_KEY);
+            }
+            if (flag !== null) {
+                url.searchParams.delete("notrack");
+                window.history.replaceState({}, "", url.pathname + url.search + url.hash);
+            }
+        } catch (e) {}
+    })();
+
+    function isNoTrack() {
+        try {
+            return localStorage.getItem(NOTRACK_KEY) === "1";
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function getReferrerType() {
+        const ref = (document.referrer || "").toLowerCase();
+        if (!ref) return "direct";
+        if (ref.includes("t.me") || ref.includes("telegram")) return "telegram";
+        if (ref.includes("google.") || ref.includes("bing.") || ref.includes("duckduckgo.") || ref.includes("naver.") || ref.includes("yahoo.")) return "search";
+        return "other";
+    }
+
+    function sendTrack(eventType, itemId, itemTitle) {
+        if (isNoTrack()) return;
+        try {
+            fetch(TRACK_URL, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    project: "lootradar",
+                    event_type: eventType,
+                    item_id: String(itemId || "").slice(0, 120),
+                    item_title: String(itemTitle || "").slice(0, 120),
+                    referrer_type: getReferrerType(),
+                }),
+                keepalive: true,
+            }).catch(() => {});
+        } catch (e) {}
+    }
+
     let allItems = [];
     let currentCat = "all";
     let query = "";
@@ -74,7 +127,7 @@
                     <h2 class="game-title">${it.title}</h2>
                     <div class="price-row">${priceHtml}</div>
                     <div class="card-footer">
-                        <a href="${it.deal_url}" target="_blank" rel="noopener sponsored" class="cta-btn ${isFree ? 'cta-free' : ''}" data-pos="${idx + 1}">${ctaLabel}</a>
+                        <a href="${it.deal_url}" target="_blank" rel="noopener sponsored" class="cta-btn ${isFree ? 'cta-free' : ''}" data-id="${it.id || ''}" data-pos="${idx + 1}">${ctaLabel}</a>
                     </div>
                 </div>
             `;
@@ -95,5 +148,16 @@
     if (searchInput) searchInput.addEventListener("input", (e) => { query = e.target.value || ""; render(); });
     if (sortSelect) sortSelect.addEventListener("change", (e) => { sortBy = e.target.value || "featured"; render(); });
 
+    if (grid) {
+        grid.addEventListener("click", (e) => {
+            const btn = e.target.closest(".cta-btn");
+            if (!btn) return;
+            const card = btn.closest(".deal-card");
+            const title = card?.querySelector(".game-title")?.textContent?.trim() || "";
+            sendTrack("click", btn.getAttribute("data-id") || "", title);
+        });
+    }
+
+    sendTrack("pv");
     load();
 })();
