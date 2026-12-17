@@ -31,7 +31,7 @@ DATA_JSON_PATH = SITE_DIR / "data" / "deals.json"
 DATA_JS_PATH = SITE_DIR / "data" / "deals.js"
 LAST_SEND_PATH = SITE_DIR / "data" / "last_send.json"
 
-USER_AGENT = "LootRadarBot/1.0 (+https://heezpark.github.io/loot-radar/)"
+USER_AGENT = "LootRadarBot/1.0 (+https://games.mytinyworks.com/)"
 HEADERS = {"User-Agent": USER_AGENT, "Accept": "application/json"}
 
 # CheapShark 스토어 ID 매핑 (Awin 수익 집중을 위해 Fanatical 단독 우선)
@@ -74,7 +74,7 @@ def build_affiliate_url(direct_url: str, store_name: str, clickref: str = "") ->
     Fanatical 직링크를 Awin 공식 딥링크(clickref 추적 포함)로 자동 변환합니다.
     """
     if not direct_url:
-        return "https://heezpark.github.io/loot-radar/"
+        return "https://games.mytinyworks.com/"
 
     if store_name == "Fanatical":
         awin_aff_id = os.getenv("AWIN_PUBLISHER_ID", "").strip()
@@ -354,7 +354,7 @@ def update_game_deals(ci_mode: bool = False, force_publish: bool = False) -> boo
     DATA_JSON_PATH.write_text(json_str + "\n", encoding="utf-8")
     DATA_JS_PATH.write_text(f"window.GAME_DEALS_DATA = {json_str};\n", encoding="utf-8")
 
-    live_url = "https://heezpark.github.io/loot-radar/"
+    live_url = "https://games.mytinyworks.com/"
     if ci_mode or os.getenv("GITHUB_ACTIONS"):
         from site_builder import build_all_site_files
         build_all_site_files()

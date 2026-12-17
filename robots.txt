@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://heezpark.github.io/loot-radar/sitemap.xml
+Sitemap: https://games.mytinyworks.com/sitemap.xml

@@ -12,7 +12,7 @@ except Exception:
 BASE_DIR = Path(__file__).resolve().parent
 SITE_DIR = BASE_DIR / "site" if (BASE_DIR / "site").exists() else BASE_DIR
 DATA_JSON_PATH = SITE_DIR / "data" / "deals.json"
-SITE_BASE_URL = "https://heezpark.github.io/loot-radar"
+SITE_BASE_URL = "https://games.mytinyworks.com"
 
 
 def render_cards_html(items: list) -> str:
