@@ -1,6 +1,6 @@
 window.GAME_DEALS_DATA = {
   "updated_at": "2026-12-17",
-  "updated_at_display": "Dec 17, 18:27 UTC",
+  "updated_at_display": "Dec 17, 18:57 UTC",
   "date_label": "Dec 17, 2026",
   "items": [
     {
@@ -17,7 +17,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Free PC Games",
@@ -33,7 +33,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-31 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-03 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -85,7 +85,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 16.25,
       "direct_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "id": "game-005",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -105,7 +105,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 16.24,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-006",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -125,7 +125,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 16.04,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "id": "game-007",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -145,7 +145,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 16.009999999999998,
       "direct_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "id": "game-008",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -165,7 +165,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.93,
       "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "id": "game-009",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -185,7 +185,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.88,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat11",
       "id": "game-010",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -205,7 +205,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.879999999999999,
       "direct_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "id": "game-011",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -225,7 +225,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 15.790000000000001,
       "direct_url": "https://www.fanatical.com/en/game/marvels-midnight-suns",
       "id": "game-012",
-      "collected_at": "2026-12-17T18:27:00+00:00"
+      "collected_at": "2026-12-17T18:57:35+00:00"
     }
   ]
 };
