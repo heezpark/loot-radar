@@ -131,6 +131,7 @@ def build_all_site_files() -> list[str]:
     <title>LootRadar — Daily Free PC Games &amp; Verified Steam Key Deals</title>
     <meta name="description" content="Updated daily: 100% free PC games (Epic Games, Steam) and verified 60-95% OFF Steam key deals from official stores (Fanatical, Humble, GMG).">
     <meta name="robots" content="index, follow">
+    <meta name="verification" content="4657fbb3b1a7d854c55cd34aba07fcc3" />
     <link rel="canonical" href="{SITE_BASE_URL}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="LootRadar — Daily Free PC Games &amp; Verified Steam Key Deals">
