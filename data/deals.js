@@ -1,7 +1,7 @@
 window.GAME_DEALS_DATA = {
-  "updated_at": "2026-12-19",
-  "updated_at_display": "Dec 19, 18:18 UTC",
-  "date_label": "Dec 19, 2026",
+  "updated_at": "2026-12-20",
+  "updated_at_display": "Dec 20, 17:46 UTC",
+  "date_label": "Dec 20, 2026",
   "items": [
     {
       "category": "Free PC Games",
@@ -17,7 +17,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Free PC Games",
@@ -33,7 +33,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-31 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-03 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -75,17 +75,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 5.09,
       "savings_pct": 92,
       "steam_rating": 85,
-      "steam_rating_count": 108545,
+      "steam_rating_count": 108548,
       "metacritic": 88,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354",
       "deal_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.950000000000003,
+      "deal_score": 15.850000000000001,
       "direct_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "id": "game-005",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -95,17 +95,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.99,
       "savings_pct": 90,
       "steam_rating": 88,
-      "steam_rating_count": 30182,
+      "steam_rating_count": 30191,
       "metacritic": 90,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
       "deal_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.940000000000001,
+      "deal_score": 15.739999999999998,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-006",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -115,57 +115,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 7.49,
       "savings_pct": 88,
       "steam_rating": 88,
-      "steam_rating_count": 88958,
+      "steam_rating_count": 88970,
       "metacritic": 91,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518699/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573",
       "deal_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.739999999999998,
+      "deal_score": 15.64,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "id": "game-007",
-      "collected_at": "2026-12-19T18:18:17+00:00"
-    },
-    {
-      "category": "Top Steam Deals",
-      "title": "The Last Campfire",
-      "store": "Fanatical",
-      "normal_price": 14.99,
-      "sale_price": 1.49,
-      "savings_pct": 90,
-      "steam_rating": 97,
-      "steam_rating_count": 6078,
-      "metacritic": 80,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727",
-      "deal_url": "https://www.fanatical.com/en/game/the-last-campfire",
-      "end_date": "",
-      "is_free": false,
-      "deal_score": 15.71,
-      "direct_url": "https://www.fanatical.com/en/game/the-last-campfire",
-      "id": "game-008",
-      "collected_at": "2026-12-19T18:18:17+00:00"
-    },
-    {
-      "category": "Top Steam Deals",
-      "title": "Prison Architect",
-      "store": "Fanatical",
-      "normal_price": 29.99,
-      "sale_price": 2.84,
-      "savings_pct": 91,
-      "steam_rating": 88,
-      "steam_rating_count": 34279,
-      "metacritic": 83,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/capsule_231x87.jpg?t=1759221867",
-      "deal_url": "https://www.fanatical.com/en/game/prison-architect",
-      "end_date": "",
-      "is_free": false,
-      "deal_score": 15.690000000000001,
-      "direct_url": "https://www.fanatical.com/en/game/prison-architect",
-      "id": "game-009",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -182,30 +142,70 @@ window.GAME_DEALS_DATA = {
       "deal_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.630000000000003,
+      "deal_score": 15.530000000000001,
       "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
-      "id": "game-010",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "id": "game-008",
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Top Steam Deals",
-      "title": "A Plague Tale: Innocence",
+      "title": "The Last Campfire",
       "store": "Fanatical",
-      "normal_price": 39.99,
-      "sale_price": 3.79,
-      "savings_pct": 91,
-      "steam_rating": 92,
-      "steam_rating_count": 23138,
-      "metacritic": 81,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345",
-      "deal_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
+      "normal_price": 14.99,
+      "sale_price": 1.49,
+      "savings_pct": 90,
+      "steam_rating": 97,
+      "steam_rating_count": 6082,
+      "metacritic": 80,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727",
+      "deal_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.610000000000001,
-      "direct_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
+      "deal_score": 15.51,
+      "direct_url": "https://www.fanatical.com/en/game/the-last-campfire",
+      "id": "game-009",
+      "collected_at": "2026-12-20T17:46:53+00:00"
+    },
+    {
+      "category": "Top Steam Deals",
+      "title": "Prison Architect",
+      "store": "Fanatical",
+      "normal_price": 29.99,
+      "sale_price": 2.84,
+      "savings_pct": 91,
+      "steam_rating": 88,
+      "steam_rating_count": 34283,
+      "metacritic": 83,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/capsule_231x87.jpg?t=1759221867",
+      "deal_url": "https://www.fanatical.com/en/game/prison-architect",
+      "end_date": "",
+      "is_free": false,
+      "deal_score": 15.490000000000002,
+      "direct_url": "https://www.fanatical.com/en/game/prison-architect",
+      "id": "game-010",
+      "collected_at": "2026-12-20T17:46:53+00:00"
+    },
+    {
+      "category": "Top Steam Deals",
+      "title": "Mortal Kombat11",
+      "store": "Fanatical",
+      "normal_price": 49.99,
+      "sale_price": 4.24,
+      "savings_pct": 92,
+      "steam_rating": 86,
+      "steam_rating_count": 26192,
+      "metacritic": 82,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/capsule_231x87.jpg?t=1780429525",
+      "deal_url": "https://www.fanatical.com/en/game/mortal-kombat11",
+      "end_date": "",
+      "is_free": false,
+      "deal_score": 15.480000000000002,
+      "direct_url": "https://www.fanatical.com/en/game/mortal-kombat11",
       "id": "game-011",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -215,17 +215,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 5.69,
       "savings_pct": 91,
       "steam_rating": 91,
-      "steam_rating_count": 145995,
+      "steam_rating_count": 146014,
       "metacritic": 83,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992",
       "deal_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.580000000000002,
+      "deal_score": 15.48,
       "direct_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "id": "game-012",
-      "collected_at": "2026-12-19T18:18:17+00:00"
+      "collected_at": "2026-12-20T17:46:53+00:00"
     }
   ]
 };
