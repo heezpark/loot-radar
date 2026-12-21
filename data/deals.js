@@ -1,6 +1,6 @@
 window.GAME_DEALS_DATA = {
   "updated_at": "2026-12-21",
-  "updated_at_display": "Dec 21, 06:23 UTC",
+  "updated_at_display": "Dec 21, 21:40 UTC",
   "date_label": "Dec 21, 2026",
   "items": [
     {
@@ -17,23 +17,23 @@ window.GAME_DEALS_DATA = {
       "end_date": "",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Free PC Games",
-      "title": "Graveyard Keeper (Epic Games)",
+      "title": "Demonic Mahjong (Epic Games)",
       "store": "Epic Games Store",
-      "normal_price": 19.99,
+      "normal_price": 16.99,
       "sale_price": 0.0,
       "savings_pct": 100,
       "steam_rating": 0,
       "metacritic": 0,
-      "image_url": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
-      "deal_url": "https://store.epicgames.com/p/graveyard-keeper-fa5116",
-      "end_date": "2026-12-21 23:59:00",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
+      "deal_url": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
+      "end_date": "2026-12-22 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-03 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Free PC Games",
@@ -81,7 +81,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-005",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Free PC Games",
@@ -97,7 +97,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-21 23:59:00",
       "is_free": true,
       "id": "game-006",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -107,17 +107,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 5.09,
       "savings_pct": 92,
       "steam_rating": 85,
-      "steam_rating_count": 108558,
+      "steam_rating_count": 108564,
       "metacritic": 88,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-sid-meiers-civilization-&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fsid-meiers-civilization-vi",
+      "deal_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.75,
       "direct_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "id": "game-007",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -127,17 +127,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.99,
       "savings_pct": 90,
       "steam_rating": 88,
-      "steam_rating_count": 30197,
+      "steam_rating_count": 30204,
       "metacritic": 90,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-metro-2033-redux&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fmetro-2033-redux",
+      "deal_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.64,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-008",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -147,17 +147,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 7.49,
       "savings_pct": 88,
       "steam_rating": 88,
-      "steam_rating_count": 88985,
+      "steam_rating_count": 88992,
       "metacritic": 91,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518699/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-mortal-kombat-11-ultimat&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fmortal-kombat-11-ultimate",
+      "deal_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.54,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "id": "game-009",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -171,13 +171,13 @@ window.GAME_DEALS_DATA = {
       "metacritic": 80,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-the-last-campfire&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fthe-last-campfire",
+      "deal_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.41,
       "direct_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "id": "game-010",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -187,17 +187,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 2.84,
       "savings_pct": 91,
       "steam_rating": 88,
-      "steam_rating_count": 34286,
+      "steam_rating_count": 34285,
       "metacritic": 83,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/capsule_231x87.jpg?t=1759221867",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-prison-architect&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fprison-architect",
+      "deal_url": "https://www.fanatical.com/en/game/prison-architect",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.39,
       "direct_url": "https://www.fanatical.com/en/game/prison-architect",
       "id": "game-011",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -207,17 +207,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.69,
       "savings_pct": 92,
       "steam_rating": 91,
-      "steam_rating_count": 13702,
+      "steam_rating_count": 13701,
       "metacritic": 91,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-deus-ex-human-revolution&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fdeus-ex-human-revolution-directors-cut",
+      "deal_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.330000000000002,
       "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "id": "game-012",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -227,17 +227,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 3.79,
       "savings_pct": 91,
       "steam_rating": 92,
-      "steam_rating_count": 23144,
+      "steam_rating_count": 23148,
       "metacritic": 81,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-a-plague-tale-innocence&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fa-plague-tale-innocence",
+      "deal_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.31,
       "direct_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
       "id": "game-013",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -247,17 +247,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 5.69,
       "savings_pct": 91,
       "steam_rating": 91,
-      "steam_rating_count": 146029,
+      "steam_rating_count": 146036,
       "metacritic": 83,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-hogwarts-legacy&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fhogwarts-legacy",
+      "deal_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.280000000000001,
       "direct_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "id": "game-014",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -267,17 +267,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 4.24,
       "savings_pct": 92,
       "steam_rating": 86,
-      "steam_rating_count": 26196,
+      "steam_rating_count": 26201,
       "metacritic": 82,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/capsule_231x87.jpg?t=1780429525",
-      "deal_url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=3189071&clickref=lr-mortal-kombat11&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fgame%2Fmortal-kombat11",
+      "deal_url": "https://www.fanatical.com/en/game/mortal-kombat11",
       "end_date": "",
       "is_free": false,
       "deal_score": 15.28,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat11",
       "id": "game-015",
-      "collected_at": "2026-12-21T06:23:22+00:00"
+      "collected_at": "2026-12-21T21:40:44+00:00"
     }
   ]
 };
