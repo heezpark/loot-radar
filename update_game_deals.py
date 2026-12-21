@@ -88,8 +88,13 @@ def build_affiliate_url(direct_url: str, store_name: str, clickref: str = "") ->
     return direct_url
 
 
-def fetch_free_pc_games(limit: int = 4) -> list[dict]:
-    """GamerPower API에서 현재 무료 배포 중인 PC 정품 게임을 조회합니다."""
+def fetch_free_pc_games(limit: int = 6, steam_quota: int = 3, epic_quota: int = 3) -> list[dict]:
+    """
+    GamerPower API에서 현재 무료 배포 중인 PC 정품 게임을 조회합니다.
+    - Steam 최대 3개, Epic 최대 3개 우선 할당 후, 6개 미만이면 GOG -> 남은 Epic -> 남은 Steam 순으로 자동 보충
+    - 같은 스토어 내에서는 정가(worth) 높은 순 우선 (동가는 API 인기도 순)
+    - Steam은 공식 스토어 직링크(Steam)와 외부 키 배포(Steam Key)를 라벨로 구분
+    """
     url = "https://www.gamerpower.com/api/giveaways?platform=pc&type=game&sort-by=popularity"
     resp = requests.get(url, headers=HEADERS, timeout=15)
     resp.raise_for_status()
@@ -97,26 +102,31 @@ def fetch_free_pc_games(limit: int = 4) -> list[dict]:
     if not isinstance(raw, list):
         return []
 
-    results = []
+    buckets: dict[str, list[dict]] = {"steam": [], "epic": [], "gog": []}
     seen = set()
-    # Epic Games / Steam / GOG 우선 정렬
-    def platform_priority(g: dict) -> int:
-        plat = (g.get("platforms") or "").lower()
-        if "epic games" in plat:
-            return 0
-        if "steam" in plat:
-            return 1
-        if "gog" in plat:
-            return 2
-        return 3
 
-    raw_sorted = sorted(raw, key=platform_priority)
-    for g in raw_sorted:
+    for pop_idx, g in enumerate(raw):
+        plat_lower = (g.get("platforms") or "").lower()
+        if "steam" in plat_lower:
+            group = "steam"
+        elif "epic games" in plat_lower:
+            group = "epic"
+        elif "gog" in plat_lower:
+            group = "gog"
+        else:
+            continue
+
         title = (g.get("title") or "").strip()
-        # 불필요한 Giveaway 접미어 정리
-        clean_title = re.sub(r"\s*\([^)]*Giveaway[^)]*\)|\s*Giveaway$", "", title, flags=re.IGNORECASE).strip()
+        # 불필요한 Giveaway / Key Giveaway 접미어 정리
+        clean_title = re.sub(
+            r"\s*\([^)]*Giveaway[^)]*\)|\s*(?:Key\s+)?Giveaway$",
+            "",
+            title,
+            flags=re.IGNORECASE,
+        ).strip()
         if not clean_title or clean_title.lower() in seen:
             continue
+        seen.add(clean_title.lower())
 
         worth_raw = (g.get("worth") or "N/A").strip()
         normal_price = 0.0
@@ -124,17 +134,58 @@ def fetch_free_pc_games(limit: int = 4) -> list[dict]:
         if m:
             normal_price = float(m.group(1))
 
-        platforms = (g.get("platforms") or "PC").replace("PC, ", "").strip()
-        store_label = platforms.split(",")[0].strip() if platforms else "PC"
+        buckets[group].append({
+            "group": group,
+            "pop_idx": pop_idx,
+            "title": clean_title,
+            "normal_price": normal_price,
+            "raw": g,
+        })
 
+    # 각 스토어 내부: 정가(worth) 높은 순 우선, 동가는 GamerPower 인기도 순
+    for grp in buckets:
+        buckets[grp].sort(key=lambda x: (-x["normal_price"], x["pop_idx"]))
+
+    # 1차 할당: Steam 최대 steam_quota, Epic 최대 epic_quota
+    picked: list[dict] = []
+    picked.extend(buckets["steam"][:steam_quota])
+    picked.extend(buckets["epic"][:epic_quota])
+
+    # 2차 보충: 6개 미만이면 GOG -> 남은 Epic -> 남은 Steam 순으로 보충
+    if len(picked) < limit:
+        remainders = (
+            buckets["gog"]
+            + buckets["epic"][epic_quota:]
+            + buckets["steam"][steam_quota:]
+        )
+        for cand in remainders:
+            if len(picked) >= limit:
+                break
+            picked.append(cand)
+
+    # 최종 노출 순서: Steam -> Epic -> GOG 순, 같은 스토어 내 정가 높은 순
+    group_order = {"steam": 0, "epic": 1, "gog": 2}
+    picked.sort(key=lambda x: (group_order[x["group"]], -x["normal_price"], x["pop_idx"]))
+
+    results = []
+    for entry in picked[:limit]:
+        g = entry["raw"]
+        grp = entry["group"]
         raw_gp_url = g.get("open_giveaway_url") or g.get("gamerpower_url") or ""
         direct_store_url = resolve_gamerpower_direct_url(raw_gp_url)
 
+        if grp == "steam":
+            store_label = "Steam" if "store.steampowered.com" in direct_store_url.lower() else "Steam Key"
+        elif grp == "epic":
+            store_label = "Epic Games Store"
+        else:
+            store_label = "GOG"
+
         results.append({
             "category": "Free PC Games",
-            "title": clean_title,
+            "title": entry["title"],
             "store": store_label,
-            "normal_price": normal_price,
+            "normal_price": entry["normal_price"],
             "sale_price": 0.0,
             "savings_pct": 100,
             "steam_rating": 0,
@@ -144,14 +195,11 @@ def fetch_free_pc_games(limit: int = 4) -> list[dict]:
             "end_date": (g.get("end_date") or "").replace("N/A", "").strip(),
             "is_free": True,
         })
-        seen.add(clean_title.lower())
-        if len(results) >= limit:
-            break
 
     return results
 
 
-def fetch_steam_key_deals(limit: int = 8) -> list[dict]:
+def fetch_steam_key_deals(limit: int = 9) -> list[dict]:
     """CheapShark API에서 Fanatical · Humble · GMG의 초특가 정품 PC 게임 딜을 조회합니다."""
     all_candidates = []
     for store_id, meta in STORE_META.items():
@@ -318,14 +366,14 @@ def update_game_deals(ci_mode: bool = False, force_publish: bool = False) -> boo
 
     print("🎮 Fetching Free PC Games (GamerPower)...")
     try:
-        free_games = fetch_free_pc_games(limit=4)
+        free_games = fetch_free_pc_games(limit=6)
     except Exception as e:
         print(f"  ❌ GamerPower error: {e}")
         free_games = []
 
     print("🔥 Fetching Top Steam Key Deals (CheapShark)...")
     try:
-        paid_deals = fetch_steam_key_deals(limit=8)
+        paid_deals = fetch_steam_key_deals(limit=9)
     except Exception as e:
         print(f"  ❌ CheapShark error: {e}")
         paid_deals = []
