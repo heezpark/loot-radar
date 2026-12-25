@@ -1,7 +1,7 @@
 window.GAME_DEALS_DATA = {
-  "updated_at": "2026-12-24",
-  "updated_at_display": "Dec 24, 19:55 UTC",
-  "date_label": "Dec 24, 2026",
+  "updated_at": "2026-12-25",
+  "updated_at_display": "Dec 25, 19:20 UTC",
+  "date_label": "Dec 25, 2026",
   "items": [
     {
       "category": "Free PC Games",
@@ -17,23 +17,23 @@ window.GAME_DEALS_DATA = {
       "end_date": "",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Free PC Games",
-      "title": "Sea of Stars: Sunset Edition (Epic Games)",
+      "title": "DEATHLOOP (Epic Games)",
       "store": "Epic Games Store",
-      "normal_price": 34.99,
+      "normal_price": 59.99,
       "sale_price": 0.0,
       "savings_pct": 100,
       "steam_rating": 0,
       "metacritic": 0,
-      "image_url": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
-      "deal_url": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
-      "end_date": "2026-12-25 23:59:00",
+      "image_url": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+      "deal_url": "https://store.epicgames.com/en-US/p/deathloop",
+      "end_date": "2026-12-26 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-03 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Free PC Games",
@@ -81,23 +81,23 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-005",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Free PC Games",
-      "title": "Bunnyhop (Epic Games)",
-      "store": "Epic Games Store",
-      "normal_price": 4.99,
+      "title": "Memoria (GOG)",
+      "store": "GOG",
+      "normal_price": 19.99,
       "sale_price": 0.0,
       "savings_pct": 100,
       "steam_rating": 0,
       "metacritic": 0,
-      "image_url": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-      "deal_url": "https://store.epicgames.com/p/bunnyhop-a179fb",
-      "end_date": "2026-12-31 23:59:00",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+      "deal_url": "https://www.gog.com/en/game/memoria",
+      "end_date": "2026-12-28 23:59:00",
       "is_free": true,
       "id": "game-006",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -107,17 +107,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 5.39,
       "savings_pct": 91,
       "steam_rating": 91,
-      "steam_rating_count": 146110,
+      "steam_rating_count": 146141,
       "metacritic": 83,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992",
       "deal_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.68,
+      "deal_score": 15.48,
       "direct_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "id": "game-007",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -127,17 +127,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 5.09,
       "savings_pct": 92,
       "steam_rating": 85,
-      "steam_rating_count": 108604,
+      "steam_rating_count": 108616,
       "metacritic": 88,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354",
       "deal_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.25,
+      "deal_score": 15.150000000000002,
       "direct_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "id": "game-008",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -147,17 +147,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.99,
       "savings_pct": 90,
       "steam_rating": 88,
-      "steam_rating_count": 30233,
+      "steam_rating_count": 30245,
       "metacritic": 90,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
       "deal_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.239999999999998,
+      "deal_score": 15.04,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-009",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -167,17 +167,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 3.37,
       "savings_pct": 93,
       "steam_rating": 84,
-      "steam_rating_count": 5212,
+      "steam_rating_count": 5213,
       "metacritic": 72,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301640/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301640/capsule_231x87.jpg?t=1734453776",
       "deal_url": "https://www.fanatical.com/en/game/zombie-army-trilogy",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.17,
+      "deal_score": 14.969999999999999,
       "direct_url": "https://www.fanatical.com/en/game/zombie-army-trilogy",
       "id": "game-010",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -187,37 +187,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 7.49,
       "savings_pct": 88,
       "steam_rating": 88,
-      "steam_rating_count": 89025,
+      "steam_rating_count": 89044,
       "metacritic": 91,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518699/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573",
       "deal_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.04,
+      "deal_score": 14.940000000000001,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "id": "game-011",
-      "collected_at": "2026-12-24T19:55:30+00:00"
-    },
-    {
-      "category": "Top Steam Deals",
-      "title": "Clash - Artifacts of Chaos",
-      "store": "Fanatical",
-      "normal_price": 29.99,
-      "sale_price": 2.69,
-      "savings_pct": 91,
-      "steam_rating": 89,
-      "steam_rating_count": 1454,
-      "metacritic": 69,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1430680/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1430680/capsule_231x87.jpg?t=1778170033",
-      "deal_url": "https://www.fanatical.com/en/game/clash-artifacts-of-chaos",
-      "end_date": "",
-      "is_free": false,
-      "deal_score": 15.02,
-      "direct_url": "https://www.fanatical.com/en/game/clash-artifacts-of-chaos",
-      "id": "game-012",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -227,17 +207,37 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.49,
       "savings_pct": 90,
       "steam_rating": 97,
-      "steam_rating_count": 6098,
+      "steam_rating_count": 6099,
       "metacritic": 80,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727",
       "deal_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "end_date": "",
       "is_free": false,
-      "deal_score": 15.01,
+      "deal_score": 14.81,
       "direct_url": "https://www.fanatical.com/en/game/the-last-campfire",
+      "id": "game-012",
+      "collected_at": "2026-12-25T19:20:02+00:00"
+    },
+    {
+      "category": "Top Steam Deals",
+      "title": "Prison Architect",
+      "store": "Fanatical",
+      "normal_price": 29.99,
+      "sale_price": 2.84,
+      "savings_pct": 91,
+      "steam_rating": 88,
+      "steam_rating_count": 34299,
+      "metacritic": 83,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/capsule_231x87.jpg?t=1759221867",
+      "deal_url": "https://www.fanatical.com/en/game/prison-architect",
+      "end_date": "",
+      "is_free": false,
+      "deal_score": 14.79,
+      "direct_url": "https://www.fanatical.com/en/game/prison-architect",
       "id": "game-013",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -247,17 +247,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 1.69,
       "savings_pct": 92,
       "steam_rating": 91,
-      "steam_rating_count": 13703,
+      "steam_rating_count": 13705,
       "metacritic": 91,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099",
       "deal_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "end_date": "",
       "is_free": false,
-      "deal_score": 14.93,
+      "deal_score": 14.73,
       "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "id": "game-014",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -267,17 +267,17 @@ window.GAME_DEALS_DATA = {
       "sale_price": 3.79,
       "savings_pct": 91,
       "steam_rating": 92,
-      "steam_rating_count": 23163,
+      "steam_rating_count": 23170,
       "metacritic": 81,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345",
       "deal_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
       "end_date": "",
       "is_free": false,
-      "deal_score": 14.909999999999998,
+      "deal_score": 14.709999999999999,
       "direct_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
       "id": "game-015",
-      "collected_at": "2026-12-24T19:55:30+00:00"
+      "collected_at": "2026-12-25T19:20:02+00:00"
     }
   ]
 };
