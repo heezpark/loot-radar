@@ -1,6 +1,6 @@
 window.GAME_DEALS_DATA = {
   "updated_at": "2026-12-30",
-  "updated_at_display": "Dec 30, 20:15 UTC",
+  "updated_at_display": "Dec 30, 20:41 UTC",
   "date_label": "Dec 30, 2026",
   "items": [
     {
@@ -17,7 +17,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Free PC Games",
@@ -33,7 +33,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2026-12-31 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-03 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Free PC Games",
@@ -81,7 +81,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-005",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Free PC Games",
@@ -97,7 +97,7 @@ window.GAME_DEALS_DATA = {
       "end_date": "2027-01-02 23:59:00",
       "is_free": true,
       "id": "game-006",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -117,7 +117,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.780000000000001,
       "direct_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "id": "game-007",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -137,7 +137,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.45,
       "direct_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "id": "game-008",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -157,7 +157,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.34,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-009",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -177,7 +177,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.27,
       "direct_url": "https://www.fanatical.com/en/game/zombie-army-trilogy",
       "id": "game-010",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -197,7 +197,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.240000000000002,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "id": "game-011",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -217,7 +217,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.11,
       "direct_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "id": "game-012",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -237,7 +237,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.09,
       "direct_url": "https://www.fanatical.com/en/game/prison-architect",
       "id": "game-013",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -257,7 +257,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.030000000000001,
       "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "id": "game-014",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -277,7 +277,7 @@ window.GAME_DEALS_DATA = {
       "deal_score": 14.01,
       "direct_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
       "id": "game-015",
-      "collected_at": "2026-12-30T20:15:55+00:00"
+      "collected_at": "2026-12-30T20:41:20+00:00"
     }
   ]
 };
