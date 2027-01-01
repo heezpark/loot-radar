@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31",
-  "updated_at_display": "Dec 31, 20:53 UTC",
-  "date_label": "Dec 31, 2026",
+  "updated_at": "2027-01-01",
+  "updated_at_display": "Jan 01, 20:52 UTC",
+  "date_label": "Jan 01, 2027",
   "items": [
     {
       "category": "Free PC Games",
@@ -13,11 +13,11 @@
       "steam_rating": 0,
       "metacritic": 0,
       "image_url": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
-      "deal_url": "https://store.epicgames.com/p/payday-3",
+      "deal_url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
       "end_date": "2027-01-07 23:59:00",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Free PC Games",
@@ -33,7 +33,7 @@
       "end_date": "2027-01-03 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,23 +65,23 @@
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Free PC Games",
-      "title": "Bunnyhop (Epic Games)",
+      "title": "Together After Dark (Epic Games)",
       "store": "Epic Games Store",
-      "normal_price": 4.99,
+      "normal_price": 2.99,
       "sale_price": 0.0,
       "savings_pct": 100,
       "steam_rating": 0,
       "metacritic": 0,
-      "image_url": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-      "deal_url": "https://store.epicgames.com/p/bunnyhop-a179fb",
-      "end_date": "2026-12-31 23:59:00",
+      "image_url": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "deal_url": "https://store.epicgames.com/en-US/p/together-after-dark-fa0ce0",
+      "end_date": "2027-01-02 23:59:00",
       "is_free": true,
       "id": "game-005",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Free PC Games",
@@ -97,7 +97,7 @@
       "end_date": "2027-01-02 23:59:00",
       "is_free": true,
       "id": "game-006",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -107,17 +107,17 @@
       "sale_price": 5.39,
       "savings_pct": 91,
       "steam_rating": 91,
-      "steam_rating_count": 146434,
+      "steam_rating_count": 146490,
       "metacritic": 83,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992",
       "deal_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "end_date": "",
       "is_free": false,
-      "deal_score": 14.68,
+      "deal_score": 14.48,
       "direct_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "id": "game-007",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -127,17 +127,17 @@
       "sale_price": 5.09,
       "savings_pct": 92,
       "steam_rating": 85,
-      "steam_rating_count": 108715,
+      "steam_rating_count": 108726,
       "metacritic": 88,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354",
       "deal_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "end_date": "",
       "is_free": false,
-      "deal_score": 14.25,
+      "deal_score": 14.150000000000002,
       "direct_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "id": "game-008",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -147,17 +147,17 @@
       "sale_price": 1.99,
       "savings_pct": 90,
       "steam_rating": 88,
-      "steam_rating_count": 30326,
+      "steam_rating_count": 30337,
       "metacritic": 90,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
       "deal_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "end_date": "",
       "is_free": false,
-      "deal_score": 14.239999999999998,
+      "deal_score": 14.04,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-009",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -167,17 +167,17 @@
       "sale_price": 7.49,
       "savings_pct": 88,
       "steam_rating": 88,
-      "steam_rating_count": 89123,
+      "steam_rating_count": 89143,
       "metacritic": 91,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518699/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573",
       "deal_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "end_date": "",
       "is_free": false,
-      "deal_score": 14.04,
+      "deal_score": 13.940000000000001,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "id": "game-010",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -187,57 +187,17 @@
       "sale_price": 1.49,
       "savings_pct": 90,
       "steam_rating": 97,
-      "steam_rating_count": 6120,
+      "steam_rating_count": 6125,
       "metacritic": 80,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727",
       "deal_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "end_date": "",
       "is_free": false,
-      "deal_score": 14.01,
+      "deal_score": 13.81,
       "direct_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "id": "game-011",
-      "collected_at": "2026-12-31T20:53:25+00:00"
-    },
-    {
-      "category": "Top Steam Deals",
-      "title": "Deus Ex: Human Revolution - Director's Cut",
-      "store": "Fanatical",
-      "normal_price": 19.99,
-      "sale_price": 1.69,
-      "savings_pct": 92,
-      "steam_rating": 91,
-      "steam_rating_count": 13712,
-      "metacritic": 91,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099",
-      "deal_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
-      "end_date": "",
-      "is_free": false,
-      "deal_score": 13.93,
-      "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
-      "id": "game-012",
-      "collected_at": "2026-12-31T20:53:25+00:00"
-    },
-    {
-      "category": "Top Steam Deals",
-      "title": "A Plague Tale: Innocence",
-      "store": "Fanatical",
-      "normal_price": 39.99,
-      "sale_price": 3.79,
-      "savings_pct": 91,
-      "steam_rating": 92,
-      "steam_rating_count": 23203,
-      "metacritic": 81,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345",
-      "deal_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
-      "end_date": "",
-      "is_free": false,
-      "deal_score": 13.909999999999998,
-      "direct_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
-      "id": "game-013",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -247,37 +207,77 @@
       "sale_price": 2.84,
       "savings_pct": 91,
       "steam_rating": 88,
-      "steam_rating_count": 34319,
+      "steam_rating_count": 34320,
       "metacritic": 83,
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
       "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/capsule_231x87.jpg?t=1759221867",
       "deal_url": "https://www.fanatical.com/en/game/prison-architect",
       "end_date": "",
       "is_free": false,
-      "deal_score": 13.89,
+      "deal_score": 13.79,
       "direct_url": "https://www.fanatical.com/en/game/prison-architect",
-      "id": "game-014",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "id": "game-012",
+      "collected_at": "2027-01-01T20:52:32+00:00"
     },
     {
       "category": "Top Steam Deals",
-      "title": "Mortal Kombat11",
+      "title": "Deus Ex: Human Revolution - Director's Cut",
       "store": "Fanatical",
-      "normal_price": 49.99,
-      "sale_price": 4.24,
+      "normal_price": 19.99,
+      "sale_price": 1.69,
       "savings_pct": 92,
-      "steam_rating": 86,
-      "steam_rating_count": 26240,
-      "metacritic": 82,
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/header.jpg",
-      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/capsule_231x87.jpg?t=1780429525",
-      "deal_url": "https://www.fanatical.com/en/game/mortal-kombat11",
+      "steam_rating": 91,
+      "steam_rating_count": 13731,
+      "metacritic": 91,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099",
+      "deal_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "end_date": "",
       "is_free": false,
-      "deal_score": 13.88,
-      "direct_url": "https://www.fanatical.com/en/game/mortal-kombat11",
+      "deal_score": 13.73,
+      "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
+      "id": "game-013",
+      "collected_at": "2027-01-01T20:52:32+00:00"
+    },
+    {
+      "category": "Top Steam Deals",
+      "title": "A Plague Tale: Innocence",
+      "store": "Fanatical",
+      "normal_price": 39.99,
+      "sale_price": 3.79,
+      "savings_pct": 91,
+      "steam_rating": 92,
+      "steam_rating_count": 23207,
+      "metacritic": 81,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345",
+      "deal_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
+      "end_date": "",
+      "is_free": false,
+      "deal_score": 13.709999999999999,
+      "direct_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
+      "id": "game-014",
+      "collected_at": "2027-01-01T20:52:32+00:00"
+    },
+    {
+      "category": "Top Steam Deals",
+      "title": "Marvels Midnight Suns",
+      "store": "Fanatical",
+      "normal_price": 59.99,
+      "sale_price": 5.09,
+      "savings_pct": 92,
+      "steam_rating": 83,
+      "steam_rating_count": 12100,
+      "metacritic": 83,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368260/header.jpg",
+      "fallback_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368260/22ceb95668e63bebc3ea4a9970e0b40cfe375b0c/capsule_231x87.jpg?t=1797544383",
+      "deal_url": "https://www.fanatical.com/en/game/marvels-midnight-suns",
+      "end_date": "",
+      "is_free": false,
+      "deal_score": 13.69,
+      "direct_url": "https://www.fanatical.com/en/game/marvels-midnight-suns",
       "id": "game-015",
-      "collected_at": "2026-12-31T20:53:25+00:00"
+      "collected_at": "2027-01-01T20:52:32+00:00"
     }
   ]
 }
