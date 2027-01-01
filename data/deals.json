@@ -1,6 +1,6 @@
 {
   "updated_at": "2027-01-01",
-  "updated_at_display": "Jan 01, 20:52 UTC",
+  "updated_at_display": "Jan 01, 21:16 UTC",
   "date_label": "Jan 01, 2027",
   "items": [
     {
@@ -13,11 +13,11 @@
       "steam_rating": 0,
       "metacritic": 0,
       "image_url": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
-      "deal_url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+      "deal_url": "https://store.epicgames.com/p/payday-3",
       "end_date": "2027-01-07 23:59:00",
       "is_free": true,
       "id": "game-001",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Free PC Games",
@@ -33,7 +33,7 @@
       "end_date": "2027-01-03 23:59:00",
       "is_free": true,
       "id": "game-002",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Free PC Games",
@@ -49,7 +49,7 @@
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-003",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Free PC Games",
@@ -65,7 +65,7 @@
       "end_date": "2027-01-09 23:59:00",
       "is_free": true,
       "id": "game-004",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Free PC Games",
@@ -81,7 +81,7 @@
       "end_date": "2027-01-02 23:59:00",
       "is_free": true,
       "id": "game-005",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Free PC Games",
@@ -97,7 +97,7 @@
       "end_date": "2027-01-02 23:59:00",
       "is_free": true,
       "id": "game-006",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -117,7 +117,7 @@
       "deal_score": 14.48,
       "direct_url": "https://www.fanatical.com/en/game/hogwarts-legacy",
       "id": "game-007",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -137,7 +137,7 @@
       "deal_score": 14.150000000000002,
       "direct_url": "https://www.fanatical.com/en/game/sid-meiers-civilization-vi",
       "id": "game-008",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -157,7 +157,7 @@
       "deal_score": 14.04,
       "direct_url": "https://www.fanatical.com/en/game/metro-2033-redux",
       "id": "game-009",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -177,7 +177,7 @@
       "deal_score": 13.940000000000001,
       "direct_url": "https://www.fanatical.com/en/game/mortal-kombat-11-ultimate",
       "id": "game-010",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -197,7 +197,7 @@
       "deal_score": 13.81,
       "direct_url": "https://www.fanatical.com/en/game/the-last-campfire",
       "id": "game-011",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -217,7 +217,7 @@
       "deal_score": 13.79,
       "direct_url": "https://www.fanatical.com/en/game/prison-architect",
       "id": "game-012",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -237,7 +237,7 @@
       "deal_score": 13.73,
       "direct_url": "https://www.fanatical.com/en/game/deus-ex-human-revolution-directors-cut",
       "id": "game-013",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -257,7 +257,7 @@
       "deal_score": 13.709999999999999,
       "direct_url": "https://www.fanatical.com/en/game/a-plague-tale-innocence",
       "id": "game-014",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     },
     {
       "category": "Top Steam Deals",
@@ -277,7 +277,7 @@
       "deal_score": 13.69,
       "direct_url": "https://www.fanatical.com/en/game/marvels-midnight-suns",
       "id": "game-015",
-      "collected_at": "2027-01-01T20:52:32+00:00"
+      "collected_at": "2027-01-01T21:16:26+00:00"
     }
   ]
 }
